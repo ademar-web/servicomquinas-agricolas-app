@@ -1,0 +1,67 @@
+
+:root {
+  --verde: #174d35;
+  --verde-2: #236746;
+  --verde-claro: #eaf3ed;
+  --laranja: #f28c28;
+  --grafite: #202a25;
+  --cinza: #66736b;
+  --fundo: #f7f9f7;
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body { font-family: Inter, system-ui, -apple-system, "Segoe UI", sans-serif; color: var(--grafite); background: #fff; }
+a { text-decoration: none; }
+.navbar { background: rgba(255,255,255,.97); box-shadow: 0 3px 22px rgba(17,48,31,.08); }
+.navbar-brand { color: var(--verde); font-weight: 850; letter-spacing: -.7px; font-size: 1.35rem; }
+.brand-mark { display:inline-grid; place-items:center; width:40px; height:40px; margin-right:8px; color:white; background:var(--verde); border-radius:12px; }
+.nav-link { color:#35443b; font-weight:600; }
+.nav-link:hover, .nav-link.active { color:var(--verde-2); }
+.btn-brand { background:var(--laranja); border:0; color:#1f2a23; font-weight:800; border-radius:999px; padding:.85rem 1.35rem; }
+.btn-brand:hover { background:#ffab4d; color:#1f2a23; }
+.btn-outline-brand { border:1px solid var(--verde); color:var(--verde); border-radius:999px; font-weight:700; padding:.8rem 1.25rem; }
+.btn-outline-brand:hover { background:var(--verde); color:#fff; }
+.hero { position:relative; overflow:hidden; color:white; background:linear-gradient(90deg,rgba(10,39,25,.92),rgba(10,39,25,.68)),url('assets/pulverizador-lavoura.jpg') center/cover; padding:112px 0 100px; }
+.hero:after { content:""; position:absolute; width:360px; height:360px; border:1px solid rgba(255,255,255,.18); border-radius:50%; right:-90px; bottom:-210px; }
+.hero h1 { font-size:clamp(2.4rem,5vw,4.5rem); font-weight:850; letter-spacing:-2px; line-height:1.05; max-width:780px; }
+.hero p { color:rgba(255,255,255,.84); font-size:1.12rem; max-width:650px; }
+.eyebrow { text-transform:uppercase; letter-spacing:2px; font-size:.75rem; font-weight:800; color:var(--laranja); }
+.section { padding:82px 0; }
+.section-soft { background:var(--fundo); }
+.section-title { color:var(--verde); font-weight:850; letter-spacing:-1px; }
+.section-lead { color:var(--cinza); max-width:720px; }
+.feature-card, .product-card, .info-card { border:1px solid #e7eee8; border-radius:20px; background:#fff; height:100%; box-shadow:0 10px 30px rgba(20,60,36,.045); }
+.feature-card { padding:26px; }
+.icon-box { width:52px; height:52px; display:grid; place-items:center; border-radius:15px; background:var(--verde-claro); color:var(--verde); font-size:1.4rem; margin-bottom:18px; }
+.product-card { overflow:hidden; transition:transform .2s, box-shadow .2s; }
+.product-card:hover { transform:translateY(-5px); box-shadow:0 16px 36px rgba(20,60,36,.12); }
+.product-card img { width:100%; height:230px; object-fit:cover; }
+.product-card .card-body { padding:22px; }
+.product-card h3 { color:var(--verde); font-size:1.15rem; font-weight:800; }
+.product-card p { color:var(--cinza); font-size:.94rem; }
+.about-band { background:var(--verde); color:#fff; border-radius:26px; padding:42px; }
+.about-band p { color:rgba(255,255,255,.82); }
+.stat { border-left:3px solid var(--laranja); padding-left:14px; }
+.stat strong { display:block; font-size:1.6rem; }
+.stat span { color:rgba(255,255,255,.72); font-size:.85rem; }
+.contact-panel { background:#fff; border:1px solid #e5ece6; border-radius:22px; padding:28px; }
+.contact-item { display:flex; gap:14px; margin:18px 0; }
+.contact-item i { color:var(--verde-2); font-size:1.25rem; }
+.cta { background:linear-gradient(120deg,#173f2d,#236746); color:#fff; border-radius:26px; padding:48px; }
+.cta p { color:rgba(255,255,255,.8); }
+.page-hero { background:var(--verde); color:white; padding:68px 0; }
+.page-hero h1 { font-weight:850; letter-spacing:-1px; }
+.legal-content { max-width:900px; }
+.legal-content h2 { color:var(--verde); font-size:1.35rem; font-weight:800; margin-top:2rem; }
+.legal-content p, .legal-content li { color:#526158; line-height:1.75; }
+.notice { background:#fff7eb; border-left:4px solid var(--laranja); padding:16px 18px; border-radius:10px; color:#65451f; }
+footer { background:#17251d; color:#fff; padding:48px 0 24px; }
+footer a { color:#d4e3d8; }
+footer a:hover { color:#fff; }
+.footer-muted { color:#aabbb0; font-size:.9rem; }
+@media (max-width: 767px) {
+ .hero { padding:82px 0 76px; }
+ .section { padding:60px 0; }
+ .about-band,.cta { padding:28px; }
+ .product-card img { height:210px; }
+}
